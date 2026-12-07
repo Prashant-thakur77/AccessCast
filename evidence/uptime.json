@@ -3105,12 +3105,27 @@
      "ms": 26
     }
    ]
+  },
+  {
+   "ts": "2026-12-07T03:43:20+00:00",
+   "checks": [
+    {
+     "url": "https://accesscast.vercel.app/",
+     "status": "HTTPError",
+     "ms": 62
+    },
+    {
+     "url": "https://accesscast.vercel.app/data/catalog.json",
+     "status": "HTTPError",
+     "ms": 34
+    }
+   ]
   }
  ],
  "summary": {
-  "samples": 207,
+  "samples": 208,
   "all_ok": 118,
   "first": "2026-10-15T21:29:56+00:00",
-  "last": "2026-12-06T22:26:09+00:00"
+  "last": "2026-12-07T03:43:20+00:00"
  }
 }
