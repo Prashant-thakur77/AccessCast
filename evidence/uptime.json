@@ -3150,12 +3150,27 @@
      "ms": 274
     }
    ]
+  },
+  {
+   "ts": "2026-12-08T15:17:48+00:00",
+   "checks": [
+    {
+     "url": "https://accesscast.vercel.app/",
+     "status": 200,
+     "ms": 369
+    },
+    {
+     "url": "https://accesscast.vercel.app/data/catalog.json",
+     "status": 200,
+     "ms": 286
+    }
+   ]
   }
  ],
  "summary": {
-  "samples": 210,
-  "all_ok": 119,
+  "samples": 211,
+  "all_ok": 120,
   "first": "2026-10-15T21:29:56+00:00",
-  "last": "2026-12-08T03:58:09+00:00"
+  "last": "2026-12-08T15:17:48+00:00"
  }
 }
