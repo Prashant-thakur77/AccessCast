@@ -4020,12 +4020,27 @@
      "ms": 191
     }
    ]
+  },
+  {
+   "ts": "2026-12-26T22:37:00+00:00",
+   "checks": [
+    {
+     "url": "https://accesscast.vercel.app/",
+     "status": 200,
+     "ms": 106
+    },
+    {
+     "url": "https://accesscast.vercel.app/data/catalog.json",
+     "status": 200,
+     "ms": 78
+    }
+   ]
   }
  ],
  "summary": {
-  "samples": 268,
-  "all_ok": 177,
+  "samples": 269,
+  "all_ok": 178,
   "first": "2026-10-15T21:29:56+00:00",
-  "last": "2026-12-26T18:44:31+00:00"
+  "last": "2026-12-26T22:37:00+00:00"
  }
 }
